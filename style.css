@@ -1,0 +1,60 @@
+@font-face {
+    font-family: cronical;
+    src: url('/BeautifulPeoplePersonalUse-dE0g.ttf');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-image: url('/car.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    image-rendering: auto;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    padding-top: 80px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h1{
+    font-family: 'cronical';
+    font-size: 80px;
+    font-weight: 100;
+    letter-spacing: 7px;
+    color: white;
+}
+
+.btn{
+    border: 1px solid white;
+    outline: none;
+    background-color: transparent;
+    border-radius: 3px;
+    padding: 10px 20px;
+    position: relative;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.btn:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 0 20px 30px white;
+}
