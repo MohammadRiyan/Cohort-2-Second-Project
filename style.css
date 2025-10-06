@@ -1,6 +1,6 @@
 @font-face {
     font-family: cronical;
-    src: url('/BeautifulPeoplePersonalUse-dE0g.ttf');
+    src: url('BeautifulPeoplePersonalUse-dE0g.ttf');
 }
 
 *{
@@ -15,7 +15,7 @@ html,body{
 }
 
 body{
-    background-image: url('/car.jpg');
+    background-image: url('car.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
